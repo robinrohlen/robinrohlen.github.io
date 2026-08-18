@@ -26,7 +26,7 @@ author:
   avatar           : "profile.png"
   name             : "Robin Rohlén"
   pronouns         : "he/him"  
-  bio              : "Postdoc"
+  bio              : "I develop and use methods to study the neural control of movement"
   location         : # "Earth"
   employer         : "Imperial College London"
   uri              : # URL
@@ -41,7 +41,7 @@ author:
   orcid            : "https://orcid.org/0000-0003-4328-5467"
   semantic         : # URL
   ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : 
   researchgate     : "https://www.researchgate.net/profile/Robin-Rohlen"
   scopus           : # URL
   zotero           : # URL
