@@ -35,12 +35,12 @@ author_profile: true
 * **Rohlén, R.**, Stålberg, E., Stöverud, K. H., Yu, J., & Grönlund, C. (2018). Ultrasound-based Imaging of Motor Units in Skeletal Muscle Tissue. In the Annual Swedish National Meeting for Biomedical Engineering, Umeå, October 9-10.
 * **Rohlén, R.**, Stöverud, K. H., Yu, J., & Grönlund, C. (2017). Segmentation of Motor Unit Territories in Ultrasound Image Sequences of Contracting Skeletal Muscle Tissue. In the Annual Swedish National Meeting for Biomedical Engineering, Västerås, October 10-11.
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+# {% if author.googlescholar %}
+#   You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
+# {% endif %}
 
-{% include base_path %}
+# {% include base_path %}
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+# {% for post in site.publications reversed %}
+#   {% include archive-single.html %}
+# {% endfor %}
